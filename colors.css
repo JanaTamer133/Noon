@@ -1,0 +1,72 @@
+:root{
+    --primary: #FEEE00;
+    --black: #000;
+    --black2: #0E0E0E;
+    --black3: #212121;
+    --white: #fff;
+    --light: #FCFBF4;
+    --light-grey: #F2F4F7;
+    --text-color1: #1D2939;
+    --text-color2: #2A2727;
+    --text-color3: #404553;
+    --text-color4: #757575;
+    --text-color5: #98A2B3;
+    --text-color6: #454545;
+    --blue: #3866DF;
+    --light-blue: #F7F9FE;
+    --green: #008200;
+    --light-green: #38AE04;
+    --color-grey4: #f3f4f8;
+    --color-grey5: #7e859b;
+    --color-gray6: #EFF3FD;
+    --dark-grey: #6f727d;
+    --dark-grey2: #667085;
+    --dark-grey3: #6E6E6E;
+    --dark-gray4: #666D85;
+    --dark-gray5: #9BA0B1;
+
+
+    --pink: #FAF3FE;
+}
+
+
+/* --------Color Fonts-------------- */
+.fc-color1{color: var(--text-color1);}
+.fc-color2{color: var(--text-color2);}
+.fc-color3{color: var(--text-color3);}
+.fc-color4{color: var(--text-color4);}
+.fc-color5{color: var(--text-color5);}
+.fc-color6{color: var(--text-color6);}
+.fc-grey5{color: var(--color-grey5);}
+.fc-dark-grey2{color: var(--dark-grey2);}
+.fc-dark-grey3{color: var(--dark-grey3);}
+.fc-dark-grey4{color: var(--dark-gray4);}
+.fc-black{color: var(--black)}
+.fc-blue{color: var(--blue);}
+.fc-green{color: var(--green);}
+.fc-light-green{color: var( --light-green);}
+.fc-black2{color: var( --black2);}
+.fc-black3{color: var(--black3);}
+.fc-ligh-grey{color: var(--light-grey);}
+.fc-dark-grey5{color: var(--dark-gray5);}
+.fc-white{color: var(--white);}
+/* --------Color Background----------------- */
+.bg-light{background-color: var(--light);}
+.bg-ligh-grey{background-color: var(--light-grey);}
+.bg-white{background-color: var(--white);}
+.bg-blue{background-color: var(--blue);}
+.bg-primary{background-color: var(--primary)  !important;}
+.bg-light-blue {background-color: var(--light-blue);}
+.bg-pink {background-color: var(--pink);}
+.bg-gray6 {background-color: var(--color-gray6);}
+.bg-gray4 {background-color: var(--color-grey4);}
+.bg-green{background-color: var(--green);}
+.bg-light-green{background-color: var( --light-green);}
+/* --------Border Color ----------------- */
+.border-light{border-color: var(--light) !important; }
+.border-ligh-grey{border-color: var(--light-grey) !important; }
+.border-white{border-color: var(--white) !important; }
+.border-blue{border-color: var(--blue) !important; }
+.border-primary{border-color: var(--primary)  !important;}
+.border-pink {border-color: var(--pink) !important; }
+.border-grey5 {border-color: var(--color-gray5) !important;}
