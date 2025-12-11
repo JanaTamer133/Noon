@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Product Details</title>
+
+  <link href="./css/swiper.css" rel="stylesheet" />
+  <link href="./dist/css/swiper.css" rel="stylesheet" />
+
+  <!-- fontawesome 7V -->
+  <link href="./css/all.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap 5V -->
+  <link href="./css/bootstrap.min.css" rel="stylesheet" />
+  <link href="./dist/css/all.min.css" rel="stylesheet" />
+
+  <!-- Main Style -->
+  <link href="./css/style.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./dist/css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="top-header">
+      <div class="container d-flex align-items-center gap-3">
+        <div class="logo">
+          <a class="fs-14 fw-normal fc-color3" href="#">
+            <img src="./img/logo.svg" />
+          </a>
+        </div>
+        <button class="btn-nav d-flex align-items-center gap-2" type="button" data-bs-toggle="modal"
+          data-bs-target="#map">
+          <img src="./img/egypt.svg" />
+
+          <span class="d-flex flex-column gap-1">
+            <span class="fs-14"> Deliver to </span>
+            <span class="fs-14 fw-bold">
+              Cairo
+              <svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.0303 0.530273L5.78027 5.78027L0.530273 0.530273" stroke="#7E859B" stroke-width="1.5" />
+              </svg>
+            </span>
+          </span>
+        </button>
+
+        <form class="d-flex flex-grow-1" role="search">
+          <input class="form-control m-0" type="search" placeholder="What are you looking for?" aria-label="Search" />
+        </form>
+
+        <ul class="d-flex align-items-center list-unstyled m-0 header-controls gap-2">
+          <li>
+            <a href="#" class="ar-font fs-14 fc-color3 fw-normal">العربيه</a>
+          </li>
+          <li>
+            <button class="border-0 bg-none" type="button" data-bs-toggle="modal" data-bs-target="#login">
+              login
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M9.99984 18.3332C14.6022 18.3332 18.3332 14.6022 18.3332 9.99984C18.3332 5.39746 14.6022 1.6665 9.99984 1.6665C5.39746 1.6665 1.6665 5.39746 1.6665 9.99984C1.6665 14.6022 5.39746 18.3332 9.99984 18.3332Z"
+                  stroke="#404553" stroke-width="1.66667" />
+                <path
+                  d="M6.25 14.1668C8.19308 12.1317 11.786 12.0358 13.75 14.1668M12.0792 7.91683C12.0792 9.06741 11.1452 10.0002 9.99292 10.0002C8.84075 10.0002 7.90664 9.06741 7.90664 7.91683C7.90664 6.76624 8.84075 5.8335 9.99292 5.8335C11.1452 5.8335 12.0792 6.76624 12.0792 7.91683Z"
+                  stroke="#404553" stroke-width="1.66667" stroke-linecap="round" />
+              </svg>
+            </button>
+          </li>
+          <li>
+            <button class="border-0 bg-none">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M13.761 4.30517C14.3721 4.03716 15.0291 3.89844 15.6938 3.89844C16.3586 3.89844 17.0154 4.03716 17.6265 4.30517C18.2373 4.57307 18.7888 4.96421 19.251 5.45358M15.6938 5.69844C15.2801 5.69844 14.8692 5.78463 14.484 5.95358C14.0987 6.12259 13.7452 6.37182 13.4451 6.68967L12.6538 7.52723C12.4838 7.70719 12.2471 7.80918 11.9996 7.80918C11.752 7.80918 11.5154 7.70719 11.3454 7.52723L10.5543 6.68982C9.94866 6.04872 9.13854 5.69886 8.30542 5.69886C7.4723 5.69886 6.66218 6.04872 6.05654 6.68982C5.44927 7.33266 5.0998 8.21493 5.0998 9.14489C5.0998 10.0748 5.44927 10.9571 6.05654 11.5999L11.9996 17.8909L17.9427 11.5999C18.243 11.2821 18.484 10.9019 18.6491 10.4801C18.8142 10.0581 18.8998 9.60431 18.8998 9.14489C18.8998 8.68545 18.8142 8.23161 18.6491 7.80971C18.484 7.38785 18.2432 7.00778 17.9428 6.68997C17.6427 6.37213 17.2888 6.12259 16.9035 5.95358C16.5183 5.78463 16.1074 5.69844 15.6938 5.69844ZM19.251 5.45358C19.7132 5.94271 20.0776 6.521 20.3253 7.15359C20.5728 7.78627 20.6998 8.46278 20.6998 9.14489C20.6998 9.82699 20.5728 10.5035 20.3253 11.1362C20.0776 11.7688 19.7134 12.3468 19.2512 12.8361L12.6538 19.8196C12.4838 19.9996 12.2471 20.1016 11.9996 20.1016C11.752 20.1016 11.5154 19.9996 11.3454 19.8196L4.74807 12.8361C3.81546 11.8488 3.2998 10.5202 3.2998 9.14489C3.2998 7.76955 3.81546 6.44097 4.74807 5.45373C5.68234 4.46477 6.96079 3.89886 8.30542 3.89886C9.65005 3.89886 10.9285 4.46477 11.8628 5.45373L11.9996 5.5986L12.1364 5.45389C12.5985 4.96443 13.1502 4.5731 13.761 4.30517"
+                  fill="#404553" />
+              </svg>
+            </button>
+            <button class="border-0 bg-none">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M8.26393 18.4249C8.23192 18.4249 8.2037 18.4376 8.18482 18.4561C8.16635 18.4743 8.1583 18.4963 8.1583 18.5165C8.1583 18.5368 8.16635 18.5588 8.18482 18.577C8.2037 18.5956 8.23192 18.6083 8.26393 18.6083C8.29594 18.6083 8.32417 18.5956 8.34305 18.577C8.3615 18.5588 8.36956 18.5368 8.36956 18.5165C8.36956 18.4963 8.3615 18.4743 8.34305 18.4561C8.32417 18.4376 8.29594 18.4249 8.26393 18.4249ZM7.02694 17.2807C7.35712 16.9554 7.80231 16.7749 8.26393 16.7749C8.72556 16.7749 9.17075 16.9554 9.50093 17.2807C9.83151 17.6063 10.0196 18.0506 10.0196 18.5165C10.0196 18.9825 9.83151 19.4269 9.50093 19.7525C9.17075 20.0778 8.72556 20.2583 8.26393 20.2583C7.80231 20.2583 7.35712 20.0778 7.02694 19.7525C6.69635 19.4269 6.5083 18.9825 6.5083 18.5165C6.5083 18.0506 6.69635 17.6063 7.02694 17.2807Z"
+                  fill="#404553" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M3.45771 3.58234C3.36199 3.57532 3.23177 3.57481 2.99921 3.57481H2.7498C2.29417 3.57481 1.9248 3.20545 1.9248 2.74981C1.9248 2.29418 2.29417 1.92481 2.7498 1.92481H2.99921C3.00716 1.92481 3.0151 1.92481 3.02302 1.92481C3.22302 1.92478 3.41486 1.92477 3.57836 1.93675C3.75839 1.94995 3.96031 1.98048 4.16833 2.07026L4.17392 2.07267C4.46666 2.20158 4.72408 2.40914 4.91053 2.67977C5.04141 2.86786 5.11031 3.06176 5.15687 3.23573C5.19935 3.39449 5.23435 3.58278 5.27027 3.776C5.27152 3.78277 5.27279 3.78955 5.27405 3.79634C5.27401 3.7961 5.2741 3.79658 5.27405 3.79634L5.43872 4.67481H17.6616C17.954 4.67478 18.2244 4.67476 18.4477 4.69419C18.6843 4.71476 18.9617 4.7628 19.2265 4.91912C19.5909 5.13304 19.8672 5.47184 20.0006 5.87515L20.0011 5.87694C20.0983 6.17315 20.0825 6.45726 20.0491 6.69206C20.0178 6.91103 19.9572 7.17029 19.8923 7.44807L18.4293 13.6894C18.4272 13.7 18.425 13.7106 18.4225 13.7212C18.416 13.7487 18.4095 13.7769 18.4029 13.8055C18.3309 14.118 18.2461 14.4858 18.029 14.7797C17.8417 15.0334 17.5894 15.2312 17.2997 15.3533L17.298 15.354C16.9632 15.4943 16.5855 15.493 16.2595 15.4917C16.2296 15.4915 16.2002 15.4914 16.1713 15.4914H6.47231C6.0753 15.4914 5.73459 15.2087 5.66144 14.8185L3.652 4.09874C3.61019 3.87397 3.58662 3.75074 3.56295 3.66227C3.55573 3.6353 3.55024 3.6187 3.54702 3.60974C3.54131 3.60314 3.53311 3.5959 3.52191 3.58935C3.51137 3.58758 3.49119 3.58479 3.45771 3.58234ZM5.74802 6.32481L7.15703 13.8414H16.1713C16.3939 13.8414 16.5175 13.841 16.6085 13.8344C16.6402 13.8322 16.6591 13.8296 16.6689 13.828C16.6787 13.8225 16.6871 13.8159 16.6941 13.8087C16.6977 13.7999 16.7036 13.784 16.7117 13.7585C16.7369 13.6784 16.7635 13.5683 16.8095 13.3726C16.8115 13.3622 16.8137 13.3518 16.8162 13.3415L18.2771 7.10873C18.3523 6.78691 18.3957 6.59857 18.4155 6.45943C18.4215 6.41765 18.4236 6.38996 18.4244 6.37335C18.4193 6.36544 18.4126 6.35787 18.4043 6.35115C18.3886 6.3479 18.3575 6.34257 18.3047 6.33797C18.1618 6.32554 17.9646 6.32481 17.6305 6.32481H5.74802Z"
+                  fill="#404553" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M15.5974 18.4249C15.5654 18.4249 15.5372 18.4376 15.5183 18.4561C15.4998 18.4743 15.4918 18.4963 15.4918 18.5165C15.4918 18.5368 15.4998 18.5588 15.5183 18.577C15.5372 18.5956 15.5654 18.6083 15.5974 18.6083C15.6294 18.6083 15.6577 18.5956 15.6765 18.577C15.695 18.5588 15.703 18.5368 15.703 18.5165C15.703 18.4963 15.695 18.4743 15.6765 18.4561C15.6577 18.4376 15.6294 18.4249 15.5974 18.4249ZM14.3604 17.2807C14.6906 16.9554 15.1358 16.7749 15.5974 16.7749C16.0591 16.7749 16.5042 16.9554 16.8345 17.2807C17.165 17.6063 17.353 18.0506 17.353 18.5165C17.353 18.9825 17.165 19.4269 16.8345 19.7525C16.5042 20.0778 16.0591 20.2583 15.5974 20.2583C15.1358 20.2583 14.6906 20.0778 14.3604 19.7525C14.0298 19.4269 13.8418 18.9825 13.8418 18.5165C13.8418 18.0506 14.0298 17.6063 14.3604 17.2807Z"
+                  fill="#404553" />
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom-header bg-light py-2">
+      <nav class="container">
+        <ul class="d-flex align-items-center list-unstyled m-0 gap-3">
+          <li class="menu-list">
+            <a class="fc-black fs-17 fw-bold" href="#">Electronics</a>
+            <div class="mega-menu d-none py-3">
+              <div class="w-100 bg-white">
+                <div class="container justify-content-between d-flex py-4">
+                  <div class="d-flex flex-column justify-content-between">
+                    <div class="d-flex align-items-start flex-wrap gap-3">
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          MOBILES & ACCESSORIES
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">iPhones</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Premium Androids</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Budget Smartphones</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Tablets</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Headsets & Speakers</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Wearables</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Power Banks</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Chargers</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          LAPTOPS & ACCESSORIES
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">MacBooks</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Laptops</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">
+                              Monitors
+                            </a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Printers</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Storage Devices</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Input Devices</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          GAMING ESSENTIALS
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Consoles</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Accessories</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Video Games</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Monitors</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Digital Cards</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          TVS & HOME ENTERTAINMENT
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">LED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">QLED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">OLED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">4K</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">8K</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Projectors</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Soundbars</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Streaming Devices</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">CAMERAS</h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Action Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">DSLR Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Surveillance Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Instant Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Camera Accessories</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="d-flex flex-column brands-list">
+                      <h2 class="fs-12 fc-color3">Top Brands</h2>
+                      <ul class="d-flex align-items-center gap-3 list-unstyled m-0">
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-01.avif" />
+                          Apple
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-02.avif" />
+                          Samsung
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-03.avif" />
+                          HP
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-04.avif" />
+                          Canon
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-05.avif" />
+                          Dell
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-06.avif" />
+                          Honor
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-08.avif" />
+                          Lenovo
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-10.avif" />
+                          Oppo
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-11.avif" />
+                          Xiaomi
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <img src="./img/grocery_dk_eg-nav.avif" />
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Women's Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Men's Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Kids' Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Beauty & Fragrance</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Home & Appliances</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Baby</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Toys & Games</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Supermarket</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Automotive</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Health & Nutrition</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Sports & Outdoors</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Stationery & Books</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <footer class="pt-3">
+    <div class="top-footer bg-ligh-grey py-3">
+    <div class="top-footer bg-light-grey py-3">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-auto">
+            <h2 class="mb-2 fs-21 fc-color3 fw-bold">
+              We're Always Here To Help
+            </h2>
+            <p class="m-0 fc-grey5 fs-14">
+              Reach out to us through any of these support channels
+            </p>
+          </div>
+          <ul class="col-auto d-flex align-items-center gap-5 list-unstyled m-0">
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-solid fa-info"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Help Center</span>
+                <span class="fc-color3 fs-20">help.noon.com</span>
+              </h4>
+            </li>
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Email Support</span>
+                <span class="fc-color3 fs-20">egypt@noon.com</span>
+              </h4>
+            </li>
+
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Phone Support</span>
+                <span class="fc-color3 fs-20">16358</span>
+              </h4>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="middle-footer py-3">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mt-5 justify-content-between">
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Payment Methods
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2 list-payment-methods">
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-mastercard.svg" />
+              </li>
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-visa.svg" />
+              </li>
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/valu.png" />
+              </li>
+
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-amex.svg" />
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Shop On The Go
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2">
+              <li>
+                <a target="_blank" href="https://itunes.apple.com/app/noon-%D9%86%D9%88%D9%86/id1269038866?ls=1&mt=8">
+                  <img height="35" src="./img/app-store.svg" />
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://play.google.com/store/apps/details?id=com.noon.buyerapp">
+                  <img height="35" src="./img/google-play.svg" />
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://appgallery.huawei.com/app/C100441245">
+                  <img height="35" src="./img/Huawei-icon.avif" />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Connect With Us
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2 list-brand-footer justify-content-between">
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://itunes.apple.com/app/noon-%D9%86%D9%88%D9%86/id1269038866?ls=1&mt=8">
+                  <i class="fa-brands fa-facebook-f fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://play.google.com/store/apps/details?id=com.noon.buyerapp">
+                  <i class="fa-brands fa-x-twitter fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://appgallery.huawei.com/app/C100441245">
+                  <i class="fa-brands fa-instagram fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://appgallery.huawei.com/app/C100441245">
+                  <i class="fa-brands fa-linkedin-in fs-20 fc-color3"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-footer bg-ligh-grey py-3">
+    <div class="bottom-footer bg-light-grey py-3">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <p class="col-auto mb-0 fs-14 fc-grey5 fw-normal">
+            © 2025 noon. All Rights Reserved
+          </p>
+
+          <ul class="col-auto d-flex align-items-center gap-3 list-unstyled m-0">
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Careers</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Warranty Policy</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Sell with us</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Terms of Use</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Terms of Sale</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Privacy Policy</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Map Popup -->
+  <div class="modal fade" id="map" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-20 fc-color3" id="staticBackdropLabel">
+            <img src="./img/arrow-left.svg" />
+            Add new address
+          </h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3411.4020042120064!2d29.953862299999997!3d31.2372929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5c50025714377%3A0xadb8b329818ef4a7!2steradeveloper!5e0!3m2!1sar!2seg!4v1763836885662!5m2!1sar!2seg"
+            height="575" style="border: 0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="modal-footer d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-2">
+            <img src="./img/OutOfServiceableAreaAnimation.gif" />
+            <p class="d-flex flex-column m-0 fc-color3">
+              <span class="fs-16">Outside serviceable location!</span>
+              <span class="fs-12">Move the map to a serviceable area.</span>
+            </p>
+          </div>
+          <button type="button" class="btn btn-primary fs-14 fw-bold" disabled>
+            Confirm Location
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- login Popup -->
+  <div class="modal fade" id="login" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body d-flex flex-column gap-2">
+          <h3 class="fs-24 fc-color3 text-center m-0">
+            Hala! Let's get started
+          </h3>
+          <div class="d-flex justify-content-center flex-column tab-container mx-auto gap-3">
+            <ul class="nav nav-pills justify-content-center mb-0" id="pills-tab" role="tablist">
+              <li class="nav-item flex-grow-1" role="presentation">
+                <button class="nav-link w-100 active fs-12" id="pills-home-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
+                  Login
+                </button>
+              </li>
+              <li class="nav-item flex-grow-1" role="presentation">
+                <button class="nav-link w-100 fs-12" id="pills-profile-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                  aria-selected="false">
+                  Sign Up
+                </button>
+              </li>
+            </ul>
+            <form class="w-100 d-flex flex-column gap-3 align-items-center">
+              <div class="tab-content w-100" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"
+                  tabindex="0">
+                  <input type="text" placeholder="Please enter email or mobile number"
+                    class="form-control w-100 fs-16" />
+                </div>
+                <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"
+                  tabindex="0">
+                  <div class="form-signup">
+                    <label class="fs-12 fc-grey5">Email address*</label>
+                    <input type="email" placeholder="Please enter email address" class="form-control w-100 fs-16" />
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary fs-16 fw-bold w-100" disabled>
+                Continue
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/swiper.js"></script>
+
+  <script src="./js/popper.min.js"></script>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+
+  <script src="./js/app.js"></script>
+</body><!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Product Details</title>
+
+  <link href="./css/swiper.css" rel="stylesheet" />
+  <link href="./dist/css/swiper.css" rel="stylesheet" />
+
+  <!-- fontawesome 7V -->
+  <link href="./css/all.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap 5V -->
+  <link href="./css/bootstrap.min.css" rel="stylesheet" />
+  <link href="./dist/css/all.min.css" rel="stylesheet" />
+
+  <!-- Main Style -->
+  <link href="./css/main.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./dist/css/style.css">
+</head>
+
+<body>
+  <header>
+    <div class="top-header">
+      <div class="container d-flex align-items-center gap-3">
+        <div class="logo">
+          <a class="fs-14 fw-normal fc-color3" href="#">
+            <img src="./img/logo.svg" />
+          </a>
+        </div>
+        <button class="btn-nav d-flex align-items-center gap-2" type="button" data-bs-toggle="modal"
+          data-bs-target="#map">
+          <img src="./img/egypt.svg" />
+
+          <span class="d-flex flex-column gap-1">
+            <span class="fs-14"> Deliver to </span>
+            <span class="fs-14 fw-bold">
+              Cairo
+              <svg width="12" height="7" viewBox="0 0 12 7" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11.0303 0.530273L5.78027 5.78027L0.530273 0.530273" stroke="#7E859B" stroke-width="1.5" />
+              </svg>
+            </span>
+          </span>
+        </button>
+
+        <form class="d-flex flex-grow-1" role="search">
+          <input class="form-control m-0" type="search" placeholder="What are you looking for?" aria-label="Search" />
+        </form>
+
+        <ul class="d-flex align-items-center list-unstyled m-0 header-controls gap-2">
+          <li>
+            <a href="#" class="ar-font fs-14 fc-color3 fw-normal">العربيه</a>
+          </li>
+          <li>
+            <button class="border-0 bg-none" type="button" data-bs-toggle="modal" data-bs-target="#login">
+              login
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path
+                  d="M9.99984 18.3332C14.6022 18.3332 18.3332 14.6022 18.3332 9.99984C18.3332 5.39746 14.6022 1.6665 9.99984 1.6665C5.39746 1.6665 1.6665 5.39746 1.6665 9.99984C1.6665 14.6022 5.39746 18.3332 9.99984 18.3332Z"
+                  stroke="#404553" stroke-width="1.66667" />
+                <path
+                  d="M6.25 14.1668C8.19308 12.1317 11.786 12.0358 13.75 14.1668M12.0792 7.91683C12.0792 9.06741 11.1452 10.0002 9.99292 10.0002C8.84075 10.0002 7.90664 9.06741 7.90664 7.91683C7.90664 6.76624 8.84075 5.8335 9.99292 5.8335C11.1452 5.8335 12.0792 6.76624 12.0792 7.91683Z"
+                  stroke="#404553" stroke-width="1.66667" stroke-linecap="round" />
+              </svg>
+            </button>
+          </li>
+          <li>
+            <button class="border-0 bg-none">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M13.761 4.30517C14.3721 4.03716 15.0291 3.89844 15.6938 3.89844C16.3586 3.89844 17.0154 4.03716 17.6265 4.30517C18.2373 4.57307 18.7888 4.96421 19.251 5.45358M15.6938 5.69844C15.2801 5.69844 14.8692 5.78463 14.484 5.95358C14.0987 6.12259 13.7452 6.37182 13.4451 6.68967L12.6538 7.52723C12.4838 7.70719 12.2471 7.80918 11.9996 7.80918C11.752 7.80918 11.5154 7.70719 11.3454 7.52723L10.5543 6.68982C9.94866 6.04872 9.13854 5.69886 8.30542 5.69886C7.4723 5.69886 6.66218 6.04872 6.05654 6.68982C5.44927 7.33266 5.0998 8.21493 5.0998 9.14489C5.0998 10.0748 5.44927 10.9571 6.05654 11.5999L11.9996 17.8909L17.9427 11.5999C18.243 11.2821 18.484 10.9019 18.6491 10.4801C18.8142 10.0581 18.8998 9.60431 18.8998 9.14489C18.8998 8.68545 18.8142 8.23161 18.6491 7.80971C18.484 7.38785 18.2432 7.00778 17.9428 6.68997C17.6427 6.37213 17.2888 6.12259 16.9035 5.95358C16.5183 5.78463 16.1074 5.69844 15.6938 5.69844ZM19.251 5.45358C19.7132 5.94271 20.0776 6.521 20.3253 7.15359C20.5728 7.78627 20.6998 8.46278 20.6998 9.14489C20.6998 9.82699 20.5728 10.5035 20.3253 11.1362C20.0776 11.7688 19.7134 12.3468 19.2512 12.8361L12.6538 19.8196C12.4838 19.9996 12.2471 20.1016 11.9996 20.1016C11.752 20.1016 11.5154 19.9996 11.3454 19.8196L4.74807 12.8361C3.81546 11.8488 3.2998 10.5202 3.2998 9.14489C3.2998 7.76955 3.81546 6.44097 4.74807 5.45373C5.68234 4.46477 6.96079 3.89886 8.30542 3.89886C9.65005 3.89886 10.9285 4.46477 11.8628 5.45373L11.9996 5.5986L12.1364 5.45389C12.5985 4.96443 13.1502 4.5731 13.761 4.30517"
+                  fill="#404553" />
+              </svg>
+            </button>
+            <button class="border-0 bg-none">
+              <svg width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M8.26393 18.4249C8.23192 18.4249 8.2037 18.4376 8.18482 18.4561C8.16635 18.4743 8.1583 18.4963 8.1583 18.5165C8.1583 18.5368 8.16635 18.5588 8.18482 18.577C8.2037 18.5956 8.23192 18.6083 8.26393 18.6083C8.29594 18.6083 8.32417 18.5956 8.34305 18.577C8.3615 18.5588 8.36956 18.5368 8.36956 18.5165C8.36956 18.4963 8.3615 18.4743 8.34305 18.4561C8.32417 18.4376 8.29594 18.4249 8.26393 18.4249ZM7.02694 17.2807C7.35712 16.9554 7.80231 16.7749 8.26393 16.7749C8.72556 16.7749 9.17075 16.9554 9.50093 17.2807C9.83151 17.6063 10.0196 18.0506 10.0196 18.5165C10.0196 18.9825 9.83151 19.4269 9.50093 19.7525C9.17075 20.0778 8.72556 20.2583 8.26393 20.2583C7.80231 20.2583 7.35712 20.0778 7.02694 19.7525C6.69635 19.4269 6.5083 18.9825 6.5083 18.5165C6.5083 18.0506 6.69635 17.6063 7.02694 17.2807Z"
+                  fill="#404553" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M3.45771 3.58234C3.36199 3.57532 3.23177 3.57481 2.99921 3.57481H2.7498C2.29417 3.57481 1.9248 3.20545 1.9248 2.74981C1.9248 2.29418 2.29417 1.92481 2.7498 1.92481H2.99921C3.00716 1.92481 3.0151 1.92481 3.02302 1.92481C3.22302 1.92478 3.41486 1.92477 3.57836 1.93675C3.75839 1.94995 3.96031 1.98048 4.16833 2.07026L4.17392 2.07267C4.46666 2.20158 4.72408 2.40914 4.91053 2.67977C5.04141 2.86786 5.11031 3.06176 5.15687 3.23573C5.19935 3.39449 5.23435 3.58278 5.27027 3.776C5.27152 3.78277 5.27279 3.78955 5.27405 3.79634C5.27401 3.7961 5.2741 3.79658 5.27405 3.79634L5.43872 4.67481H17.6616C17.954 4.67478 18.2244 4.67476 18.4477 4.69419C18.6843 4.71476 18.9617 4.7628 19.2265 4.91912C19.5909 5.13304 19.8672 5.47184 20.0006 5.87515L20.0011 5.87694C20.0983 6.17315 20.0825 6.45726 20.0491 6.69206C20.0178 6.91103 19.9572 7.17029 19.8923 7.44807L18.4293 13.6894C18.4272 13.7 18.425 13.7106 18.4225 13.7212C18.416 13.7487 18.4095 13.7769 18.4029 13.8055C18.3309 14.118 18.2461 14.4858 18.029 14.7797C17.8417 15.0334 17.5894 15.2312 17.2997 15.3533L17.298 15.354C16.9632 15.4943 16.5855 15.493 16.2595 15.4917C16.2296 15.4915 16.2002 15.4914 16.1713 15.4914H6.47231C6.0753 15.4914 5.73459 15.2087 5.66144 14.8185L3.652 4.09874C3.61019 3.87397 3.58662 3.75074 3.56295 3.66227C3.55573 3.6353 3.55024 3.6187 3.54702 3.60974C3.54131 3.60314 3.53311 3.5959 3.52191 3.58935C3.51137 3.58758 3.49119 3.58479 3.45771 3.58234ZM5.74802 6.32481L7.15703 13.8414H16.1713C16.3939 13.8414 16.5175 13.841 16.6085 13.8344C16.6402 13.8322 16.6591 13.8296 16.6689 13.828C16.6787 13.8225 16.6871 13.8159 16.6941 13.8087C16.6977 13.7999 16.7036 13.784 16.7117 13.7585C16.7369 13.6784 16.7635 13.5683 16.8095 13.3726C16.8115 13.3622 16.8137 13.3518 16.8162 13.3415L18.2771 7.10873C18.3523 6.78691 18.3957 6.59857 18.4155 6.45943C18.4215 6.41765 18.4236 6.38996 18.4244 6.37335C18.4193 6.36544 18.4126 6.35787 18.4043 6.35115C18.3886 6.3479 18.3575 6.34257 18.3047 6.33797C18.1618 6.32554 17.9646 6.32481 17.6305 6.32481H5.74802Z"
+                  fill="#404553" />
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M15.5974 18.4249C15.5654 18.4249 15.5372 18.4376 15.5183 18.4561C15.4998 18.4743 15.4918 18.4963 15.4918 18.5165C15.4918 18.5368 15.4998 18.5588 15.5183 18.577C15.5372 18.5956 15.5654 18.6083 15.5974 18.6083C15.6294 18.6083 15.6577 18.5956 15.6765 18.577C15.695 18.5588 15.703 18.5368 15.703 18.5165C15.703 18.4963 15.695 18.4743 15.6765 18.4561C15.6577 18.4376 15.6294 18.4249 15.5974 18.4249ZM14.3604 17.2807C14.6906 16.9554 15.1358 16.7749 15.5974 16.7749C16.0591 16.7749 16.5042 16.9554 16.8345 17.2807C17.165 17.6063 17.353 18.0506 17.353 18.5165C17.353 18.9825 17.165 19.4269 16.8345 19.7525C16.5042 20.0778 16.0591 20.2583 15.5974 20.2583C15.1358 20.2583 14.6906 20.0778 14.3604 19.7525C14.0298 19.4269 13.8418 18.9825 13.8418 18.5165C13.8418 18.0506 14.0298 17.6063 14.3604 17.2807Z"
+                  fill="#404553" />
+              </svg>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="bottom-header bg-light py-2">
+      <nav class="container">
+        <ul class="d-flex align-items-center list-unstyled m-0 gap-3">
+          <li class="menu-list">
+            <a class="fc-black fs-17 fw-bold" href="#">Electronics</a>
+            <div class="mega-menu d-none py-3">
+              <div class="w-100 bg-white">
+                <div class="container justify-content-between d-flex py-4">
+                  <div class="d-flex flex-column justify-content-between">
+                    <div class="d-flex align-items-start flex-wrap gap-3">
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          MOBILES & ACCESSORIES
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">iPhones</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Premium Androids</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Budget Smartphones</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Tablets</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Headsets & Speakers</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Wearables</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Power Banks</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Chargers</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          LAPTOPS & ACCESSORIES
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">MacBooks</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Laptops</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">
+                              Monitors
+                            </a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Printers</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Storage Devices</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Input Devices</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          GAMING ESSENTIALS
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Consoles</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Accessories</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Video Games</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Gaming Monitors</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Digital Cards</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">
+                          TVS & HOME ENTERTAINMENT
+                        </h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">LED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">QLED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">OLED</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">4K</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">8K</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Projectors</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Soundbars</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Streaming Devices</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div class="list-menu-nav">
+                        <h2 class="fs-14 fw-bold fc-black">CAMERAS</h2>
+                        <ul class="list-unstyled">
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Action Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">DSLR Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Surveillance Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Instant Cameras</a>
+                          </li>
+                          <li>
+                            <a class="fs-14 fw-normal fc-color3" href="#">Camera Accessories</a>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+
+                    <div class="d-flex flex-column brands-list">
+                      <h2 class="fs-12 fc-color3">Top Brands</h2>
+                      <ul class="d-flex align-items-center gap-3 list-unstyled m-0">
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-01.avif" />
+                          Apple
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-02.avif" />
+                          Samsung
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-03.avif" />
+                          HP
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-04.avif" />
+                          Canon
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-05.avif" />
+                          Dell
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-06.avif" />
+                          Honor
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-08.avif" />
+                          Lenovo
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-10.avif" />
+                          Oppo
+                        </li>
+                        <li class="d-flex flex-column align-items-center gap-2">
+                          <img src="./img/ar_dk_eg-logo-11.avif" />
+                          Xiaomi
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+
+                  <img src="./img/grocery_dk_eg-nav.avif" />
+                </div>
+              </div>
+            </div>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Women's Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Men's Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Kids' Fashion</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Beauty & Fragrance</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Home & Appliances</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Baby</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Toys & Games</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Supermarket</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Automotive</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Health & Nutrition</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Sports & Outdoors</a>
+          </li>
+          <li>
+            <a class="fc-black fs-17 fw-bold" href="#">Stationery & Books</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+
+  <footer class="pt-3">
+    <div class="top-footer bg-ligh-grey py-3">
+    <div class="top-footer bg-light-grey py-3">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <div class="col-auto">
+            <h2 class="mb-2 fs-21 fc-color3 fw-bold">
+              We're Always Here To Help
+            </h2>
+            <p class="m-0 fc-grey5 fs-14">
+              Reach out to us through any of these support channels
+            </p>
+          </div>
+          <ul class="col-auto d-flex align-items-center gap-5 list-unstyled m-0">
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-solid fa-info"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Help Center</span>
+                <span class="fc-color3 fs-20">help.noon.com</span>
+              </h4>
+            </li>
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-regular fa-envelope"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Email Support</span>
+                <span class="fc-color3 fs-20">egypt@noon.com</span>
+              </h4>
+            </li>
+
+            <li class="d-flex align-items-center gap-2 flex-wrap">
+              <span class="sp-info d-flex align-items-center justify-content-center bg-white border">
+                <i class="fa-solid fa-phone"></i>
+              </span>
+              <h4 class="d-flex flex-column gap-1">
+                <span class="fs-12 fc-grey5 text-uppercase">Phone Support</span>
+                <span class="fc-color3 fs-20">16358</span>
+              </h4>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="middle-footer py-3">
+      <div class="container">
+        <div class="row justify-content-between">
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-auto">
+            <h2 class="fc-color3 fs-15 fw-bold">Electronics</h2>
+            <ul class="list-unstyled d-flex flex-column gap-2 p-0 m-0">
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Mobiles</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Tablets</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Laptops</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Home Appliances</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Camera, Photo & Video</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Televisions</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Headphones</a>
+              </li>
+              <li>
+                <a class="fc-color3 fs-14 fw-normal" href="">Video Games</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="row mt-5 justify-content-between">
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Payment Methods
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2 list-payment-methods">
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-mastercard.svg" />
+              </li>
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-visa.svg" />
+              </li>
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/valu.png" />
+              </li>
+
+              <li class="bg-ligh-grey d-flex align-items-center justify-content-center">
+              <li class="bg-light-grey d-flex align-items-center justify-content-center">
+                <img height="15" src="./img/card-amex.svg" />
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Shop On The Go
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2">
+              <li>
+                <a target="_blank" href="https://itunes.apple.com/app/noon-%D9%86%D9%88%D9%86/id1269038866?ls=1&mt=8">
+                  <img height="35" src="./img/app-store.svg" />
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://play.google.com/store/apps/details?id=com.noon.buyerapp">
+                  <img height="35" src="./img/google-play.svg" />
+                </a>
+              </li>
+              <li>
+                <a target="_blank" href="https://appgallery.huawei.com/app/C100441245">
+                  <img height="35" src="./img/Huawei-icon.avif" />
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-auto d-flex flex-column gap-3">
+            <h2 class="fs-14 fw-bold fc-color3 text-center text-uppercase m-0">
+              Connect With Us
+            </h2>
+            <ul class="list-unstyled p-0 m-0 d-flex align-items-center gap-2 list-brand-footer justify-content-between">
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://itunes.apple.com/app/noon-%D9%86%D9%88%D9%86/id1269038866?ls=1&mt=8">
+                  <i class="fa-brands fa-facebook-f fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://play.google.com/store/apps/details?id=com.noon.buyerapp">
+                  <i class="fa-brands fa-x-twitter fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://appgallery.huawei.com/app/C100441245">
+                  <i class="fa-brands fa-instagram fs-20 fc-color3"></i>
+                </a>
+              </li>
+              <li>
+                <a class="bg-primary d-flex justify-content-center align-items-center" target="_blank"
+                  href="https://appgallery.huawei.com/app/C100441245">
+                  <i class="fa-brands fa-linkedin-in fs-20 fc-color3"></i>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bottom-footer bg-ligh-grey py-3">
+    <div class="bottom-footer bg-light-grey py-3">
+      <div class="container">
+        <div class="row justify-content-between align-items-center">
+          <p class="col-auto mb-0 fs-14 fc-grey5 fw-normal">
+            © 2025 noon. All Rights Reserved
+          </p>
+
+          <ul class="col-auto d-flex align-items-center gap-3 list-unstyled m-0">
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Careers</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Warranty Policy</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Sell with us</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Terms of Use</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Terms of Sale</a>
+            </li>
+            <li>
+              <a href="" class="fs-14 fc-color3 fw-normal">Privacy Policy</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Map Popup -->
+  <div class="modal fade" id="map" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-20 fc-color3" id="staticBackdropLabel">
+            <img src="./img/arrow-left.svg" />
+            Add new address
+          </h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3411.4020042120064!2d29.953862299999997!3d31.2372929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f5c50025714377%3A0xadb8b329818ef4a7!2steradeveloper!5e0!3m2!1sar!2seg!4v1763836885662!5m2!1sar!2seg"
+            height="575" style="border: 0" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+        <div class="modal-footer d-flex align-items-center justify-content-between">
+          <div class="d-flex align-items-center gap-2">
+            <img src="./img/OutOfServiceableAreaAnimation.gif" />
+            <p class="d-flex flex-column m-0 fc-color3">
+              <span class="fs-16">Outside serviceable location!</span>
+              <span class="fs-12">Move the map to a serviceable area.</span>
+            </p>
+          </div>
+          <button type="button" class="btn btn-primary fs-14 fw-bold" disabled>
+            Confirm Location
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- login Popup -->
+  <div class="modal fade" id="login" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1"
+    aria-labelledby="staticBackdropLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body d-flex flex-column gap-2">
+          <h3 class="fs-24 fc-color3 text-center m-0">
+            Hala! Let's get started
+          </h3>
+          <div class="d-flex justify-content-center flex-column tab-container mx-auto gap-3">
+            <ul class="nav nav-pills justify-content-center mb-0" id="pills-tab" role="tablist">
+              <li class="nav-item flex-grow-1" role="presentation">
+                <button class="nav-link w-100 active fs-12" id="pills-home-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">
+                  Login
+                </button>
+              </li>
+              <li class="nav-item flex-grow-1" role="presentation">
+                <button class="nav-link w-100 fs-12" id="pills-profile-tab" data-bs-toggle="pill"
+                  data-bs-target="#pills-profile" type="button" role="tab" aria-controls="pills-profile"
+                  aria-selected="false">
+                  Sign Up
+                </button>
+              </li>
+            </ul>
+            <form class="w-100 d-flex flex-column gap-3 align-items-center">
+              <div class="tab-content w-100" id="pills-tabContent">
+                <div class="tab-pane fade show active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab"
+                  tabindex="0">
+                  <input type="text" placeholder="Please enter email or mobile number"
+                    class="form-control w-100 fs-16" />
+                </div>
+                <div class="tab-pane fade" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab"
+                  tabindex="0">
+                  <div class="form-signup">
+                    <label class="fs-12 fc-grey5">Email address*</label>
+                    <input type="email" placeholder="Please enter email address" class="form-control w-100 fs-16" />
+                  </div>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary fs-16 fw-bold w-100" disabled>
+                Continue
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/swiper.js"></script>
+
+  <script src="./js/popper.min.js"></script>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+
+  <script src="./js/app.js"></script>
+</body>
+</html>
